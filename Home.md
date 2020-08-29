@@ -52,4 +52,20 @@ Trabalho atualmente com Python, Angular, Node.js e outras tecnologias, na empres
 
 <hr>
 
+- [X] Atendente e Direcionador das entregas:
+              Cancelar pedido;
+              Fazer pedido;
+              Visualizar pedido;
+- [X] Cliente (consumidor): 
+              Cancelar pedido;
+              Fazer pedido;
+              Visualizar pedido;
+              Pagar o Pedido
+- [X] Cozinheiro:
+              Visualizar Pedido;
+- [X] Motoboy (entregador):
+              Visualizar pedido;
+              Entregar pedido
+
+<h3>DIAGRAMA DE CASO DE USO</h3>
 
