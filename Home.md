@@ -33,6 +33,8 @@ Tenho 27 anos, estudante de Ciência da Computação na Universidade Presbiteria
 Amante de tecnologia e seus derivativos, futebol, video-games e principalmente um incentivador da humanidade dentro da tecnologia. <br>
 Trabalho atualmente com Python, Angular, Node.js e outras tecnologias, na empresa Docs IA. <br>
 
+<hr>
+                                                           <h3>CENÁRIO DO NEGÓCIO</h3>
 
 - [X] Atendente e Direcionador das entregas ➙ Fechar os pedidos conforme status “Entregue” e enviá-los para o faturamento interno, atualizando-o para o status interno “Aguardando Faturamento”;
 
