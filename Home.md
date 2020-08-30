@@ -52,22 +52,22 @@ Trabalho atualmente com Python, Angular, Node.js e outras tecnologias, na empres
 
 <hr>
 
-- [X] Atendente e Direcionador das entregas:
-              Cancelar pedido;
-              Fazer pedido;
-              Visualizar pedido;
-- [X] Cliente (consumidor): 
-              Cancelar pedido;
-              Fazer pedido;
-              Visualizar pedido;
-              Pagar o Pedido
-- [X] Cozinheiro:
-              Visualizar Pedido;
-- [X] Motoboy (entregador):
-              Visualizar pedido;
-              Entregar pedido
+- [X] Atendente e Direcionador das entregas:<br>
+              Cancelar pedido;<br>
+              Fazer pedido;<br>
+              Visualizar pedido;<br>
+- [X] Cliente (consumidor): <br>
+              Cancelar pedido;<br>
+              Fazer pedido;<br>
+              Visualizar pedido;<br>
+              Pagar o Pedido<br>
+- [X] Cozinheiro:<br>
+              Visualizar Pedido;<br>
+- [X] Motoboy (entregador):<br>
+              Visualizar pedido;<br>
+              Entregar pedido<br>
 
 <h3>DIAGRAMA DE CASO DE USO</h3>
 
-![](https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/Diagrama%20Caso%20Uso.png)
+![](https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/DiagramaCasoUso.png)
 
