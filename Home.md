@@ -54,18 +54,18 @@ Trabalho atualmente com Python, Angular, Node.js e outras tecnologias, na empres
 
 - [X] Atendente e Direcionador das entregas:<br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cancelar pedido;<br>
-                   Fazer pedido;<br>
-                   Visualizar pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fazer pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Visualizar pedido;<br>
 - [X] Cliente (consumidor): <br>
-                   Cancelar pedido;<br>
-                   Fazer pedido;<br>
-                   Visualizar pedido;<br>
-                   Pagar o Pedido<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cancelar pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fazer pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Visualizar pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Pagar o Pedido<br>
 - [X] Cozinheiro:<br>
-                   Visualizar Pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Visualizar Pedido;<br>
 - [X] Motoboy (entregador):<br>
-                   Visualizar pedido;<br>
-                   Entregar pedido<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Visualizar pedido;<br>
+                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entregar pedido<br>
 
 <h3>DIAGRAMA DE CASO DE USO</h3>
 
