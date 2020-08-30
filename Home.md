@@ -57,10 +57,10 @@ Trabalho atualmente com Python, Angular, Node.js e outras tecnologias, na empres
                    &nbsp&nbspFazer pedido;<br>
                    &nbsp&nbspVisualizar pedido;<br>
 - [X] Cliente (consumidor): <br>
-                   &nbsp&nbspCancelar pedido;<br>
-                   &nbsp&nbspFazer pedido;<br>
-                   &nbsp&nbspVisualizar pedido;<br>
-                   &nbsp&nbspPagar o Pedido<br>
+                   &nbsp;&nbsp;Cancelar pedido;<br>
+                   &nbsp;&nbsp;Fazer pedido;<br>
+                   &nbsp;&nbsp;Visualizar pedido;<br>
+                   &nbsp;&nbsp;Pagar o Pedido<br>
 - [X] Cozinheiro:<br>
                    &nbsp&nbspVisualizar Pedido;<br>
 - [X] Motoboy (entregador):<br>
