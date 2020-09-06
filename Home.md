@@ -32,8 +32,3 @@ Atualmente trabalho como Full Stack - Angular e .Net Core na empresa BRQ, minhas
 Tenho 27 anos, estudante de Ciência da Computação na Universidade Presbiteriana Mackenzie. Cursando o 4º semestre. <br>
 Amante de tecnologia e seus derivativos, futebol, video-games e principalmente um incentivador da humanidade dentro da tecnologia. <br>
 Trabalho atualmente com Python, Angular, Node.js e outras tecnologias, na empresa Docs IA. <br>
-
-<h3>DIAGRAMA DE CASO DE USO</h3>
-
-![](https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/DiagramaCasoUso.png)
-
