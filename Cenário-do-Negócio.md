@@ -14,6 +14,8 @@
 
 - [X] Cliente (consumidor) ➙ Realizar os pedidos pelo aplicativo/telefone/site, criando o pedido através do status “Pedido criado;
 
+- [X] SAC ➙ Receber feedback dos clientes;
+
 <hr>
 
 - [X] Atendente e Direcionador das entregas:<br>
