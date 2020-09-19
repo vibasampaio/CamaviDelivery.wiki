@@ -46,9 +46,10 @@ Casos de Fazer pedido – Visão Cliente
 | |1. Sistema informa que o pedido não está disponível por determinado motivo no momento. <br> 2. Sistema mostra uma mensagem de “Desculpa pelo incomodo” e abre uma tela de sugestão de pedidos semelhantes ao que está indisponível. |
 	
 
+| |Fluxo Alternativo – Passo 10 – Cliente não confirmou endereço (pois será um endereço diferente a ser enviado)|
+|---|---|
+|Ações do Ator | Ações do Sistema|
+|1. Sistema verifica se o novo endereço é valido de acordo com a regra de 20km de distância máximo. |2. Sistema pede a confirmação do novo endereço.|
+	
 
-Fluxo Alternativo – Passo 10 – Cliente não confirmou endereço (pois será um endereço diferente a ser enviado)
-Ações do Ator	Ações do Sistema
-	1.	Sistema verifica se o novo endereço é valido de acordo com a regra de 20km de distância máximo.
-2.	Sistema pede a confirmação do novo endereço.
 
