@@ -32,12 +32,15 @@ Casos de Fazer pedido – Visão Cliente
 |9. Cliente confirma o endereço a ser entregue o Pedido.     |10. Sistema armazena o endereço a ser entregue o pedido. <br> 11. Sistema atualização do pedido para “Pedido Criado”, onde o pedido já está disponível para o próximo passo (ser preparado). <br> 12. Sistema retorna uma mensagem de feedback para o cliente, mostrando que o pedido foi criado!|
 
 
-Fluxos alternativos: 
-Fluxo Alternativo – Passo 2 – Cliente não possui cadastro no sistema
-Ações do Ator	Ações do Sistema
-	1.	Sistema informa que o cliente não possui cadastro no sistema.
-2.	Sistema pede para o cliente realizar o seu cadastro no sistema.
-3.	Sistema abre a tela de cadastro.
+<h4>Fluxos alternativos:</h4>
+| |Fluxo Alternativo – Passo 2 – Cliente não possui cadastro no sistema |
+|---|---|
+|Ações do Ator              | Ações do Sistema|
+| |1. Sistema informa que o cliente não possui cadastro no sistema.     |
+| |2.Sistema pede para o cliente realizar o seu cadastro no sistema.    |	
+| |3. Sistema abre a tela de cadastro.                                  |
+  
+
 
 Fluxo Alternativo – Passo 4 - Pedido não está disponível no momento
 Ações do Ator	Ações do Sistema
