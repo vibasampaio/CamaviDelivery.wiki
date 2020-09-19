@@ -10,7 +10,7 @@ Especificação do Cenário – Fazer Pedido
 Casos de Fazer pedido – Visão Cliente
 |                   |                                                                                |
 |---|---|
-|Identificado       |UC001                                                                           |
+|Identificado       |01                                                                              |
 |Nome               |Fazer Pedido                                                                    |
 |Atores	            |Cliente (principal)                                                             |
 |Sumário            |Permitir o cliente realizar o pedido através da plataforma do restaurante CAMAVI|
