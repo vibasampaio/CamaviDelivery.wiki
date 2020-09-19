@@ -26,7 +26,7 @@ Casos de Fazer pedido – Visão Cliente
 |Fluxo Principal|                                                                                     |
 |---|---|
 |Ações do Ator|	Ações do Sistema|
-|1. Cliente acessa o sistema de acordo com seu cadastro.|2. O Sistema verifica o Cadastro do Cliente.</br> 3. Cliente acessa ao cardápio e escolhe seu pedido.|
+|1. Cliente acessa o sistema de acordo com seu cadastro.|2. O Sistema verifica o Cadastro do Cliente.<br> 3. Cliente acessa ao cardápio e escolhe seu pedido.|
 
 
 4.	Sistema valida se o pedido é valido (se está disponível).
