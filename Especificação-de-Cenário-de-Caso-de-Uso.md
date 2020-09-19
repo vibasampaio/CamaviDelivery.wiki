@@ -21,12 +21,15 @@ Casos de Fazer pedido – Visão Cliente
 |Pontos de Inclusão |Não há                                                                          |
 |Pontos de Extensão |Não há                                                                          |
 
-Fluxo Principal:
-Fluxo Principal
-Ações do Ator	Ações do Sistema
-1.	Cliente acessa o sistema de acordo com seu cadastro.	2.	O Sistema verifica o Cadastro do Cliente. 
+<h4>Fluxo Principal:</h4>
 
-3.	Cliente acessa ao cardápio e escolhe seu pedido.	4.	Sistema valida se o pedido é valido (se está disponível).
+|Fluxo Principal|                                                                                     |
+|---|---|
+|Ações do Ator|	Ações do Sistema|
+|1.	|Cliente acessa o sistema de acordo com seu cadastro.|	2.	O Sistema verifica o Cadastro do Cliente. 3.	Cliente acessa ao cardápio e escolhe seu pedido.|
+
+
+4.	Sistema valida se o pedido é valido (se está disponível).
 5.	Sistema Calcula o valor final do pedido e informa para o usuário.
 6.	Cliente confere o valor e confirma o Pedido.	7.	Sistema armazena os dados do Pedido.
 8.	Sistema pede a confirmação do endereço a ser entregue o Pedido.
