@@ -28,8 +28,7 @@ Casos de Fazer pedido – Visão Cliente
 |Ações do Ator|	Ações do Sistema|
 |1. Cliente acessa o sistema de acordo com seu cadastro.     |2. O Sistema verifica o Cadastro do Cliente.                |
 |3. Cliente acessa ao cardápio e escolhe seu pedido.         |4. Sistema valida se o pedido é valido (se está disponível). <br> 5. Sistema Calcula o valor final do pedido e informa para o usuário.|
-|6. Cliente confere o valor e confirma o Pedido.             |7. Sistema armazena os dados do Pedido. <br> 	
-8. Sistema pede a confirmação do endereço a ser entregue o Pedido.|
+|6. Cliente confere o valor e confirma o Pedido.             |7. Sistema armazena os dados do Pedido. <br> 8. Sistema pede a confirmação do endereço a ser entregue o Pedido.|
 |9. Cliente confirma o endereço a ser entregue o Pedido.     |10. Sistema armazena o endereço a ser entregue o pedido. <br> 11. Sistema atualização do pedido para “Pedido Criado”, onde o pedido já está disponível para o próximo passo (ser preparado). <br> 12. Sistema retorna uma mensagem de feedback para o cliente, mostrando que o pedido foi criado!|
 
 
