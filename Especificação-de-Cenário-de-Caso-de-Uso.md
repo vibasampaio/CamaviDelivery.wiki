@@ -1,6 +1,6 @@
 Especificação do Cenário – Fazer Pedido
 Regras de Negócio Casos de Uso
-|Número	Regra de Negócio                                                                                |
+|Número	Regra de Negócio |TESTE                                                                         |
 |------------------------|------------------------------------------------------------------------------|
 |RN1	                 |O Cliente deve estar cadastrado no sistema para conseguir Fazer o Pedido.     |
 RN2	O Cliente deve possuir um cartão válido para conseguir Fazer o Pedido.
