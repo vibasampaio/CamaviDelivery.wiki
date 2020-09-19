@@ -8,7 +8,8 @@ Especificação do Cenário – Fazer Pedido
 |RN3	 |O Cliente deve estar em um raio de no máximo 20Km.                            |
 
 Casos de Fazer pedido – Visão Cliente
-
+|            |       |
+|---|---|
 |Identificado|UC001|
 |Nome|	Fazer Pedido|
 |Atores	|Cliente (principal)|
