@@ -17,6 +17,7 @@
 - [X] SAC ➙ Receber feedback dos clientes;
 
 <hr>
+
 - [X] Cliente (consumidor): <br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cancelar Pedido;<br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fazer Pedido;<br>
