@@ -17,11 +17,6 @@
 - [X] SAC ➙ Receber feedback dos clientes;
 
 <hr>
-
-- [X] Atendente e Direcionador das entregas:<br>
-                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cancelar Pedido;<br>
-                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fazer Pedido;<br>
-                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Visualizar Pedido;<br>
 - [X] Cliente (consumidor): <br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Cancelar Pedido;<br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Fazer Pedido;<br>
@@ -33,5 +28,3 @@
 - [X] Motoboy (entregador):<br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Visualizar Pedido;<br>
                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Entregar Pedido;<br>
-- [X] SAC:<br>
-                   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Avaliar Serviço Prestado;<br>
