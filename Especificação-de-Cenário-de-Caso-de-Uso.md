@@ -33,6 +33,7 @@ Casos de Fazer pedido – Visão Cliente
 
 
 <h4>Fluxos alternativos:</h4>
+
 | |Fluxo Alternativo – Passo 2 – Cliente não possui cadastro no sistema |
 |---|---|
 |Ações do Ator              | Ações do Sistema|
