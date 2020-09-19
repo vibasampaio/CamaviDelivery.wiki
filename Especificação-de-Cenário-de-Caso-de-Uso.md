@@ -49,7 +49,7 @@ Casos de Fazer pedido – Visão Cliente
 | |Fluxo Alternativo – Passo 10 – Cliente não confirmou endereço (pois será um endereço diferente a ser enviado)|
 |---|---|
 |Ações do Ator | Ações do Sistema|
-|1. Sistema verifica se o novo endereço é valido de acordo com a regra de 20km de distância máximo. |2. Sistema pede a confirmação do novo endereço.|
+| |1. Sistema verifica se o novo endereço é valido de acordo com a regra de 20km de distância máximo. <br> 2. Sistema pede a confirmação do novo endereço.|
 	
 <br>
 <hr>
