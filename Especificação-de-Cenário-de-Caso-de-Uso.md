@@ -6,6 +6,7 @@ Especificação do Cenário – Fazer Pedido
 |RN1	 |O Cliente deve estar cadastrado no sistema para conseguir Fazer o Pedido.     |
 |RN2	 |O Cliente deve possuir um cartão válido para conseguir Fazer o Pedido.        |
 |RN3	 |O Cliente deve estar em um raio de no máximo 20Km.                            |
+
 Casos de Fazer pedido – Visão Cliente
 Identificador	UC001
 Nome	Fazer Pedido
