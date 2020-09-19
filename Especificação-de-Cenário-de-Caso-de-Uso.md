@@ -37,16 +37,15 @@ Casos de Fazer pedido – Visão Cliente
 | |Fluxo Alternativo – Passo 2 – Cliente não possui cadastro no sistema |
 |---|---|
 |Ações do Ator              | Ações do Sistema|
-| |1. Sistema informa que o cliente não possui cadastro no sistema.     |
-| |2.Sistema pede para o cliente realizar o seu cadastro no sistema.    |	
-| |3. Sistema abre a tela de cadastro.                                  |
+| |1. Sistema informa que o cliente não possui cadastro no sistema. <br> 2.Sistema pede para o cliente realizar o seu cadastro no sistema. <br> 3. Sistema abre a tela de cadastro.|
   
 
+| |Fluxo Alternativo – Passo 4 - Pedido não está disponível no momento  |
+|---|---|
+|Ações do Ator | Ações do Sistema|
+| |1. Sistema informa que o pedido não está disponível por determinado motivo no momento. <br> 2. Sistema mostra uma mensagem de “Desculpa pelo incomodo” e abre uma tela de sugestão de pedidos semelhantes ao que está indisponível. |
+	
 
-Fluxo Alternativo – Passo 4 - Pedido não está disponível no momento
-Ações do Ator	Ações do Sistema
-	1.	Sistema informa que o pedido não está disponível por determinado motivo no momento.
-2.	Sistema mostra uma mensagem de “Desculpa pelo incomodo” e abre uma tela de sugestão de pedidos semelhantes ao que está indisponível.
 
 Fluxo Alternativo – Passo 10 – Cliente não confirmou endereço (pois será um endereço diferente a ser enviado)
 Ações do Ator	Ações do Sistema
