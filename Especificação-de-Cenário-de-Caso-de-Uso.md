@@ -1,5 +1,6 @@
 Especificação do Cenário – Fazer Pedido
 <h4>Regras de Negócio Casos de Uso</h4>
+
 |Número	 |Descrição da Regra de Negócio                                                 |
 |--------|------------------------------------------------------------------------------|
 |RN1	 |O Cliente deve estar cadastrado no sistema para conseguir Fazer o Pedido.     |
