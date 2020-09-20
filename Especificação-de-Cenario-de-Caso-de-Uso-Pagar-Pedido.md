@@ -7,7 +7,8 @@ Especificação do Cenário – Realizar o Pagamento do Pedido
 
 Casos de Realizar o Pagamento do Pedido – Visão Cliente
 
-|Identificado       |01                                                                              |
+|Identificado       |01
+|:---:   | --- |                                                                              |
 |Nome               |Realizar o Pagamento do Pedido                                                                    |
 |Atores	            |Cliente (principal)                                                             |
 |Sumário            |Permitir o cliente realizar o pagamento do pedido, escolhendo o meio de pagamento desejado|
@@ -21,7 +22,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 <h4>Fluxo Principal:</h4>
 
 |Fluxo Principal|                                                                                     |
-|---|---|
+|---|
 |Ações do Ator|	Ações do Sistema|
 |1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente.|
 |4. Cliente recebe o pedido.             |5.Sistema notifica a chegada do entregador.|
@@ -31,7 +32,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 <h4>Fluxos alternativos:</h4>
 
 |Fluxo Alternativo – Passo 2 –  Cartão cadastrado não válido |
-|---|---|
+|---|
 |Ações do Ator              | Ações do Sistema|
 |1. Cliente pode cadastrar novo cartão |2. Sistema informa que cartão selecionado não é válido.|
   
