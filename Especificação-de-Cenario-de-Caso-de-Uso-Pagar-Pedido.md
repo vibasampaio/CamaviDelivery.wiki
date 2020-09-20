@@ -21,7 +21,6 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 
 <h4>Fluxo Principal:</h4>
 
-\|Fluxo Principal\|
 |---|---|
 |Ações do Ator|	Ações do Sistema|
 |1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente.|
@@ -29,15 +28,13 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 |6. Cliente reporta o recebimento.     |7. Sistema pede confimação do recebimento.|
 
 
-<h4>Fluxos alternativos:</h4>
+<h4>Fluxos alternativos  – Passo 2 –  Cartão cadastrado não válido</h4>
 
-||Fluxo Alternativo – Passo 2 –  Cartão cadastrado não válido |
 |---|---|
 |Ações do Ator              | Ações do Sistema|
 |1. Cliente pode cadastrar novo cartão |2. Sistema informa que cartão selecionado não é válido.|
   
-
-||Fluxo Alternativo – Passo 3 - Cliente sem dinheiro  |
+<h4>Fluxo Alternativo – Passo 3 - Cliente sem dinheiro </h4>
 |---|---|
 |Ações do Ator | Ações do Sistema|
 |1. Cliente informa não ter dinheiro |2. Sistema informa que o pedido será cancelado|
