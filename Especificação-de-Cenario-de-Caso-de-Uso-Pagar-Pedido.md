@@ -7,7 +7,7 @@ Especificação do Cenário – Realizar o Pagamento do Pedido
 
 Casos de Realizar o Pagamento do Pedido – Visão Cliente
 
-|Identificado       |01
+|Identificado       |01|
 |:---:   | --- |                                                                              |
 |Nome               |Realizar o Pagamento do Pedido                                                                    |
 |Atores	            |Cliente (principal)                                                             |
