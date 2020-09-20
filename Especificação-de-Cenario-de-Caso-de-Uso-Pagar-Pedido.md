@@ -20,7 +20,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 |Pontos de Extensão |Pagamento com cartão ou dinheiro                                                                         |
 
 <h4>Fluxo Principal:</h4>
-|Fluxo Principal|Fluxo Principal |
+||Fluxo Principal|
 |---|---|
 |Ações do Ator|	Ações do Sistema|
 |1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente.|
