@@ -25,29 +25,54 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 |---|---|
 |Ações do Ator|	Ações do Sistema|
 |1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente.                |
-         |3. Sistema exibe as informações do cadastro do cliente.
-|6. Cliente confere o valor e confirma o Pedido.             |7. Sistema armazena os dados do Pedido. <br> 8. Sistema pede a confirmação do endereço a ser entregue o Pedido.|
-|9. Cliente confirma o endereço a ser entregue o Pedido.     |10. Sistema armazena o endereço a ser entregue o pedido. <br> 11. Sistema atualização do pedido para “Pedido Criado”, onde o pedido já está disponível para o próximo passo (ser preparado). <br> 12. Sistema retorna uma mensagem de feedback para o cliente, mostrando que o pedido foi criado!|
+|          |3. Sistema exibe as informações do cadastro do cliente.|
+|4. Cliente recebe o pedido.             |5.Sistema notifica a chegada do entregador.|
+|6. Cliente reporta o recebimento.     |7. Sistema pede confimação do recebimento.|
 
 
 <h4>Fluxos alternativos:</h4>
 
-| |Fluxo Alternativo – Passo 2 – Cliente não possui cadastro no sistema |
+| |Fluxo Alternativo – Passo 2 –  Cartão cadastrado não válido |
 |---|---|
 |Ações do Ator              | Ações do Sistema|
-| |1. Sistema informa que o cliente não possui cadastro no sistema. <br> 2.Sistema pede para o cliente realizar o seu cadastro no sistema. <br> 3. Sistema abre a tela de cadastro.|
+|1. Cliente pode cadastrar novo cartão |2. Sistema informa que cartão selecionado não é válido.|
   
 
-| |Fluxo Alternativo – Passo 4 - Pedido não está disponível no momento  |
+| |Fluxo Alternativo – Passo 3 - Cliente sem dinheiro  |
 |---|---|
 |Ações do Ator | Ações do Sistema|
-| |1. Sistema informa que o pedido não está disponível por determinado motivo no momento. <br> 2. Sistema mostra uma mensagem de “Desculpa pelo incomodo” e abre uma tela de sugestão de pedidos semelhantes ao que está indisponível. |
+|1. Cliente informa não ter dinheiro |2. Sistema informa que o pedido será cancelado|
 	
 
-| |Fluxo Alternativo – Passo 10 – Cliente não confirmou endereço (pois será um endereço diferente a ser enviado)|
+Casos de Realizar o Pagamento do Pedido – Visão Entregador
+
+|                   |                                                                                |
+|---|---|
+|Identificado       |02                                                                              |
+|Nome               |Realizar o Pagamento do Pedido                                                                    |
+|Atores	            |Entregador (Principal)                                                             |
+|Sumário            |Permitir o entregador saber as informações do pedido.|
+|Complexidade       |Baixa                                                                            |
+|Regras de Negócio  |RN1                                                                 |
+|Pré-condições	    |Informações do cadastro do cliente e do pedido realizado.                                         |
+|Pós-condição	    |Informação sobre o status do pagamento.                         |
+|Pontos de Inclusão |Não há                                                                          |
+|Pontos de Extensão |Pagamento com cartão ou dinheiro                                                                         |
+
+<h4>Fluxo Principal:</h4>
+
+|Fluxo Principal|                                                                                     |
+|---|---|
+|Ações do Ator|	Ações do Sistema|
+|1. Entregador vai até o destino.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente           |
+|3. Entregador entrega o pedido          |4.Sistema notifica que entregador chegou ao destino.|
+|5. Entregador reporta a entrega.             |6.Sistema pede confimação da entrega.|
+
+| |Fluxo Alternativo – Passo 2 – Cliente sem dinheiro  |
 |---|---|
 |Ações do Ator | Ações do Sistema|
-| |1. Sistema verifica se o novo endereço é valido de acordo com a regra de 20km de distância máximo. <br> 2. Sistema pede a confirmação do novo endereço.|
+|1. Entregador informa que Cliente não possui dinheiro |2. Sistema informa que o pedido deve ser devolvido.|
+	
 	
 <br>
 <hr>
