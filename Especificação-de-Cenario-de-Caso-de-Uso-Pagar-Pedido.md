@@ -6,7 +6,7 @@ Especificação do Cenário – Realizar o Pagamento do Pedido
 |RN1	 |Entregas só são feitas no raio de ação da empresa.    |
 
 Casos de Realizar o Pagamento do Pedido – Visão Cliente
-|                   |                                                                                |
+
 |---|---|
 |Identificado       |01                                                                              |
 |Nome               |Realizar o Pagamento do Pedido                                                                    |
@@ -24,8 +24,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 |Fluxo Principal|                                                                                     |
 |---|---|
 |Ações do Ator|	Ações do Sistema|
-|1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente.                |
-|          |3. Sistema exibe as informações do cadastro do cliente.|
+|1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente.|
 |4. Cliente recebe o pedido.             |5.Sistema notifica a chegada do entregador.|
 |6. Cliente reporta o recebimento.     |7. Sistema pede confimação do recebimento.|
 
@@ -46,7 +45,6 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 
 Casos de Realizar o Pagamento do Pedido – Visão Entregador
 
-|                   |                                                                                |
 |---|---|
 |Identificado       |02                                                                              |
 |Nome               |Realizar o Pagamento do Pedido                                                                    |
