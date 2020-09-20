@@ -46,6 +46,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 Casos de Realizar o Pagamento do Pedido – Visão Entregador
 
 |Identificado       |02                                                                              |
+|---|---|
 |Nome               |Realizar o Pagamento do Pedido                                                                    |
 |Atores	            |Entregador (Principal)                                                             |
 |Sumário            |Permitir o entregador saber as informações do pedido.|
