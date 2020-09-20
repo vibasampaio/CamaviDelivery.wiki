@@ -59,7 +59,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Entregador
 
 <h4>Fluxo Principal:</h4>
 
-|Fluxo Principal|                                                                                     |
+|Fluxo Principal|                                                                              
 |---|---|
 |Ações do Ator|	Ações do Sistema|
 |1. Entregador vai até o destino.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente           |
