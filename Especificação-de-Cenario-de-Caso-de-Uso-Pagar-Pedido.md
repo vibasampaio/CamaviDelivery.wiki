@@ -32,7 +32,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 <h4>Fluxos alternativos:</h4>
 
 |Fluxo Alternativo – Passo 2 –  Cartão cadastrado não válido |
-|---|
+|---|---|
 |Ações do Ator              | Ações do Sistema|
 |1. Cliente pode cadastrar novo cartão |2. Sistema informa que cartão selecionado não é válido.|
   
