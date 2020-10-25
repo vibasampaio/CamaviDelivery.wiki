@@ -16,8 +16,8 @@ Casos de Fazer pedido – Visão Cliente
 |Sumário            |Permitir o cliente realizar o pedido através da plataforma do restaurante CAMAVI|
 |Complexidade       |Alta                                                                            |
 |Regras de Negócio  |RN1, RN2, RN3                                                                   |
-|Pré-condições	    |Cliente deve estar cadastrado no sistema                                        |
-|Pós-condição	    |Informa ao cliente que o Pedido foi Criado com Sucesso!                         |
+|Pré-condições	    |Cliente deve estar cadastrado no sistema, caso não esteja cadastrado, ele é enviado para tela de cadastro. |
+|Pós-condição	    |Informa ao cliente que o Pedido foi Criado com Sucesso! E o pedido é enviado para a cozinha para se iniciar o preparo dele. |
 |Pontos de Inclusão |Não há                                                                          |
 |Pontos de Extensão |Não há                                                                          |
 
