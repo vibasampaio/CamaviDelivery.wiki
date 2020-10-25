@@ -14,8 +14,8 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 |Sumário            |Permitir o cliente realizar o pagamento do pedido, escolhendo o meio de pagamento desejado|
 |Complexidade       |média                                                                            |
 |Regras de Negócio  |RN1                                                                 |
-|Pré-condições	    |Informações do cadastro do cliente e do pedido realizado.                                         |
-|Pós-condição	    |Informação sobre o status do pagamento.                         |
+|Pré-condições	    |O pedido a ser pago pelo cliente deve ser um pedido que foi realizado pelo próprio cliente.                                         |
+|Pós-condição	    |São exibidos para o cliente informações sobre o status do pagamento, se ele foi concluído com sucesso ou não.                         |
 |Pontos de Inclusão |Não há                                                                          |
 |Pontos de Extensão |Pagamento com cartão ou dinheiro                                                                         |
 
