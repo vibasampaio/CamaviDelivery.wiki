@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/DiagramaDeClasse.png">
+<img src="https://github.com/vibasampaio/CamaviDelivery/blob/master/diagram%20de%20classes.png">
 
   <h3>Descrição Resumida de Cada Classe</h3>
 
