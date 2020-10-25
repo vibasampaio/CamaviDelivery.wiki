@@ -62,14 +62,18 @@ Casos de Realizar o Pagamento do Pedido – Visão Entregador
 |Fluxo Principal||                                                                              
 |---|---|
 |Ações do Ator|	Ações do Sistema|
-|1. Entregador vai até o destino.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente           |
-|3. Entregador entrega o pedido          |4.Sistema notifica que entregador chegou ao destino.|
-|5. Entregador reporta a entrega e se o pagamento foi realizado com sucesso.             |6. Sistema pede confirmação do pagamento.|
+|1. Entregador chega ao destino e informa a opção de pagamento que o cliente optou.   |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe a informação de pagamento escolhida pelo cliente           |
+|4. Entregador pede para o cliente confirmar o pagamento         |5.Sistema notifica que o pedido foi pago com sucesso.|
 
-|Fluxo Alternativo – Passo 2 – Cliente sem dinheiro  ||
+|Fluxo Alternativo – Passo 5 – Cliente sem dinheiro  ||
 |---|---|
 |Ações do Ator | Ações do Sistema|
-|1. Entregador informa que Cliente não possui dinheiro |2. Sistema informa que o pedido deve ser devolvido.|
+|1. Entregador informa que Cliente não possui dinheiro |2. Sistema informa que o pedido deve ser cancelado.|
+
+|Fluxo Alternativo – Passo 5 – Cartão inválido ou sem saldo suficiente ||
+|---|---|
+|Ações do Ator | Ações do Sistema|
+|1. Entregador informa que o cartão é inválido ou não possui saldo suficiente. |2. Sistema informa que o pedido deve ser cancelado.|
 	
 	
 <br>
