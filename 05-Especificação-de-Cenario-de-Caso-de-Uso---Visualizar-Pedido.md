@@ -18,7 +18,7 @@ Caso de Uso Visualizar pedido – Visão Cliente
 |Ator Envolvido     |Cliente (principal)                                                        						      |
 |Descrição          |Permitir ao cliente a visualização do status do pedido em tempo real       						      |
 |Complexidade       |Média                                                                          						  |                                                                   
-|Pré-condição	    |Pedido exibido ao cliente.                                                                               |
+|Pré-condição	    |Pedido deve existir e caso seja acessado pelo cliente, o pedido deve ser do próprio cliente.                                                                             |
 |Pós-condição	    |Informações ao cliente sobre o status pedido apresentadas pelo cozinheiro e/ou entregador responsáveis.  |
 
 <h4>Fluxo Principal:</h4>
