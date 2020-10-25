@@ -24,9 +24,9 @@ Casos de Realizar o Pagamento do Pedido – Visão Cliente
 |Fluxo Principal||
 |---|---|
 |Ações do Ator|	Ações do Sistema|
-|1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente.|
-|4. Cliente recebe o pedido.             |5.Sistema notifica a chegada do entregador.|
-|6. Cliente reporta o recebimento.     |7. Sistema pede confimação do recebimento.|
+|1. Cliente realiza o pagamento de acordo com a opção configurada.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente. <br> Sistema pede para o cliente informar a opção de pagamento.|
+|5. Cliente informa a opção de pagamento e os dados se for cartão.            |7. Sistema valida as informações do pagamento (se for cartão se os dados estão corretos) e pede para que o cliente confirme o pagamento.|
+|8. Cliente confirma o pagamento.     |9. Sistema informa que o pagamento foi realizado com sucesso.|
 
 
 <h4>Fluxos alternativos: </h4>
@@ -64,7 +64,7 @@ Casos de Realizar o Pagamento do Pedido – Visão Entregador
 |Ações do Ator|	Ações do Sistema|
 |1. Entregador vai até o destino.     |2. Sistema busca as informações do cliente. <br> 3. Sistema exibe as informações do cadastro do cliente           |
 |3. Entregador entrega o pedido          |4.Sistema notifica que entregador chegou ao destino.|
-|5. Entregador reporta a entrega.             |6.Sistema pede confimação da entrega.|
+|5. Entregador reporta a entrega e se o pagamento foi realizado com sucesso.             |6. Sistema pede confirmação do pagamento.|
 
 |Fluxo Alternativo – Passo 2 – Cliente sem dinheiro  ||
 |---|---|
