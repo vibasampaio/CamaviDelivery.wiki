@@ -1,1 +1,2 @@
-aqui
+[[https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/diagramaSequenciaVisualizarPedidoEntregador.png|alt=octocat]]
+[[https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/diagramaSequenciaVisualizarPedidoCliente.png|alt=octocat]]
