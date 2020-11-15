@@ -1,2 +1,2 @@
-[[https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/diagramaSequenciaVisualizarPedidoEntregador.png|alt=octocat]]
-[[https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/diagramaSequenciaVisualizarPedidoCliente.png|alt=octocat]]
+[[https://github.com/vibasampaio/CamaviDelivery/blob/master/visualizarPagamentoCliente.png|alt=octocat]]
+[[https://github.com/vibasampaio/CamaviDelivery/blob/master/visualizarPagamentoEntregador.png|alt=octocat]]
