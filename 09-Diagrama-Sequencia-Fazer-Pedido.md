@@ -1,1 +1,1 @@
-[[https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/diagSequenciaFazerPedido.png%7Calt=octocat]]
+[[https://raw.githubusercontent.com/vibasampaio/CamaviDelivery/master/diagSequenciaFazerPedido.pn|alt=octocat]]
